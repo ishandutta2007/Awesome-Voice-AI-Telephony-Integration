@@ -72,34 +72,34 @@ The Voice AI & Telephony Integration market (AI voice agents and programmable vo
 
 ## 💻 Open-Source GitHub Projects
 
-- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers)  
+- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub_Stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers)  
   Open-source Python framework for building real-time voice and multimodal conversational agents. Supports WebRTC, WebSockets, Twilio, Daily, and dozens of STT/LLM/TTS providers with low-latency audio pipelines.
 
-- **[LiveKit Agents](https://github.com/livekit/agents)** [![GitHub stars](https://img.shields.io/github/stars/livekit/agents?style=social&color=white)](https://github.com/livekit/agents/stargazers)  
+- **[LiveKit Agents](https://github.com/livekit/agents)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/agents?style=social&color=white)](https://github.com/livekit/agents/stargazers)  
   Framework for building real-time, server-side programmable voice and video AI agents on top of LiveKit's WebRTC infrastructure, with native SIP trunking and telephony integration.
 
-- **[TEN Framework](https://github.com/TEN-framework/ten-framework)** [![GitHub stars](https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social&color=white)](https://github.com/TEN-framework/ten-framework/stargazers)  
+- **[TEN Framework](https://github.com/TEN-framework/ten-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social&color=white)](https://github.com/TEN-framework/ten-framework/stargazers)  
   Open-source framework for conversational voice AI agents featuring real-time RTC, modular C++/Go/Python extensions, and low-latency speech-to-speech orchestration.
 
-- **[Dograh](https://github.com/dograh-hq/dograh)** [![GitHub stars](https://img.shields.io/github/stars/dograh-hq/dograh?style=social&color=white)](https://github.com/dograh-hq/dograh/stargazers)  
+- **[Dograh](https://github.com/dograh-hq/dograh)** [![GitHub_Stars](https://img.shields.io/github/stars/dograh-hq/dograh?style=social&color=white)](https://github.com/dograh-hq/dograh/stargazers)  
   BSD-2-Clause open-source Vapi/Retell alternative with a **visual drag-and-drop workflow builder**. One-command Docker setup, built-in auto-generated keys and LLM/TTS/STT stack for immediate testing, and bring-your-own-provider support for Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, and Asterisk ARI. Maintained by YC alumni; optional telemetry can be disabled.
 
-- **[Vocode](https://github.com/vocodedev/vocode-core)** [![GitHub stars](https://img.shields.io/github/stars/vocodedev/vocode-core?style=social&color=white)](https://github.com/vocodedev/vocode-core/stargazers)  
+- **[Vocode](https://github.com/vocodedev/vocode-core)** [![GitHub_Stars](https://img.shields.io/github/stars/vocodedev/vocode-core?style=social&color=white)](https://github.com/vocodedev/vocode-core/stargazers)  
   Open-source Python library for building voice-based LLM agents that connect to phone calls (Twilio, Vonage), Zoom meetings, and local audio streams.
 
-- **[AVA AI Voice Agent for Asterisk](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk)** [![GitHub stars](https://img.shields.io/github/stars/hkjarral/ava-ai-voice-agent-for-asterisk?style=social&color=white)](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk/stargazers)  
+- **[AVA AI Voice Agent for Asterisk](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk)** [![GitHub_Stars](https://img.shields.io/github/stars/hkjarral/ava-ai-voice-agent-for-asterisk?style=social&color=white)](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk/stargazers)  
   Production-oriented AI voice agent that connects Asterisk (ARI + AudioSocket) to OpenAI Realtime, Deepgram Voice Agent, Google Live, or ElevenLabs. Configuration via YAML; documented production deployment guide covering scaling, security hardening, and Docker networking. Ships with `gpt-realtime` as the default model.
 
-- **[ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter)** [![GitHub stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social&color=white)](https://github.com/rasonyang/ai-native-callcenter/stargazers)  
+- **[ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter)** [![GitHub_Stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social&color=white)](https://github.com/rasonyang/ai-native-callcenter/stargazers)  
   Self-hosted AI call center built on **FreeSWITCH** where the AI answers by default and transfers to human agents via `mod_callcenter` queues. Single Go binary plus PostgreSQL and FreeSWITCH; supports OpenAI, Grok, Qwen, Doubao, or a custom Realtime gateway. One CDR per conversation across bot and human phases.
 
-- **[Bolna](https://github.com/bolna-ai/bolna)** [![GitHub stars](https://img.shields.io/github/stars/bolna-ai/bolna?style=social&color=white)](https://github.com/bolna-ai/bolna/stargazers)  
+- **[Bolna](https://github.com/bolna-ai/bolna)** [![GitHub_Stars](https://img.shields.io/github/stars/bolna-ai/bolna?style=social&color=white)](https://github.com/bolna-ai/bolna/stargazers)  
   Open-source conversational voice AI agent platform designed for end-to-end telephony workflows, supporting Twilio, Plivo, and custom SIP/WebSocket integrations.
 
-- **[VoicEra](https://github.com/COSS-India/VoicEra)** [![GitHub stars](https://img.shields.io/github/stars/COSS-India/VoicEra?style=social&color=white)](https://github.com/COSS-India/VoicEra/stargazers)  
+- **[VoicEra](https://github.com/COSS-India/VoicEra)** [![GitHub_Stars](https://img.shields.io/github/stars/COSS-India/VoicEra?style=social&color=white)](https://github.com/COSS-India/VoicEra/stargazers)  
   Apache-2.0 licensed, self-hosted voice AI infrastructure explicitly designed for **digital public infrastructure and low-resource languages**. Provider-neutral architecture with Bhashini and AI4Bharat integrations for Indic languages; supports Vobiz and Plivo telephony, Docker deployment, and full data ownership.
 
-- **[OpenRing](https://github.com/elifalanrocha/openring)** [![GitHub stars](https://img.shields.io/github/stars/elifalanrocha/openring?style=social&color=white)](https://github.com/elifalanrocha/openring/stargazers)  
+- **[OpenRing](https://github.com/elifalanrocha/openring)** [![GitHub_Stars](https://img.shields.io/github/stars/elifalanrocha/openring?style=social&color=white)](https://github.com/elifalanrocha/openring/stargazers)  
   Self-hosted, MIT-licensed voice AI agent platform with a **Vapi-compatible API**—change the base URL and migrate existing Vapi configurations. No platform fees; you pay providers (Deepgram, OpenAI, Twilio, etc.) directly. Runs via `npx openring` or Docker, with a 100% local stack option (Whisper, Ollama, Kokoro). Supports Twilio, Telnyx, Plivo, Vonage, and any SIP trunk.
 
 
