@@ -1,6 +1,15 @@
-# Awesome-Voice-AI-Telephony-Integration
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Voice AI & Telephony Integration Banner" />
+</p>
 
-## Top Voice AI & Telephony Integration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoCllor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followersiishandutta2007?label=Follow" /></a>
+</p>
+
+# 🎙️ Awesome-Voice-AI-Telephony-Integration
+
+## 📞 Top Voice AI & Telephony Integration Ecosystem
 
 
 
@@ -40,101 +49,58 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The Voice AI & Telephony Integration market (AI voice agents and programmable voice infrastructure) is valued at approximately **$2.5B–$2.75B in 2025** and is projected to reach **$3.5B+ in 2026** (within a broader Conversational AI market of ~$17.7B–$18.0B), growing at a **35%–39% CAGR**. The sector has a **hybrid market structure**: **concentrated** at the foundation and infrastructure layer (dominated by hyperscalers, major CPaaS providers like Twilio, and leading TTS/LLM vendors), but **highly fragmented and competitive** at the application and orchestration layer (where specialized startups like Vapi, Retell AI, and Bland AI compete alongside open-source alternatives).
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Voice](https://www.oracle.com/)** | Enterprise voice capabilities within Oracle's CX and cloud communications stack; suited for organizations already invested in Oracle's customer experience ecosystem. | Pay-as-you-go OCI consumption (Universal Credits; quote-based for enterprise CX voice). | **30-day free trial** with **$300 in cloud credits** + **Always Free** tier (limited Ampere compute, Autonomous DB, 10 TB/mo egress). | **$57B+** annual revenue (Oracle Corp.) |
+| **[Twilio](https://www.twilio.com/)** | Foundational programmable communications platform providing SIP trunking, phone numbers, TwiML, Media Streams, and ConversationRelay API for real-time voice AI. | **$0.0085/min** inbound & **$0.0140/min** outbound (US local); numbers from **$1.15/mo**; ConversationRelay from **~$0.07/min**. | Free trial account (no credit card required) with **~$15.50** in promotional starting credit; no permanent free voice tier. | **$5.07B** annual revenue |
+| **[Genesys Cloud](https://www.genesys.com/)** | Enterprise contact center and communications platform with AI orchestration, predictive routing, and workforce engagement (full CCaaS suite). | **$75/user/mo** (CX 1, voice-only, billed annually); **$115/user/mo** (CX 2, omnichannel); **$155–$240/user/mo** (CX 3–4). | No self-serve free trial; **GCX Activate** evaluation tenant via sales (capped at **10 users**, restricted test call durations & bot allocations). | **~$3.0B** annual revenue (~$2.9B ARR) |
+| **[RingCentral](https://www.ringcentral.com/)** | Unified communications platform with voice, video, and messaging; API access for integrations, though not a primary choice for custom voice AI agent pipelines. | **$20/user/mo** (RingEX Core, billed annually; $30/mo monthly); RingCX contact center from **$65/user/mo**. | **14-day free trial** on self-serve RingEX plans (typically limited to 1–5 users); no self-serve trial for RingCX. | **$2.52B** annual revenue (~$2.62B TTM) |
+| **[Vonage](https://www.vonage.com/)** | Communications platform with programmable voice, SIP, and Vonage AI Studio for building conversational agents; supported by OpenRing and Dograh. | Pay-as-you-go per-second billing starting at **~$0.01538/min** global PSTN (**~$0.008/min** US domestic) + virtual number rental fee. | Free developer trial account (no credit card) with **promotional starting credit**; restricted to verified account phone numbers only. | **~$1.3B–$1.4B** annual revenue (acquired by Ericsson for $6.2B) |
+| **[Five9](https://www.five9.com/)** | Cloud contact center platform with AI-powered agent assist, IVR, and voice analytics; strong in enterprise contact center deployments. | **$119/user/mo** (Digital bundle, no voice) or **$159/user/mo** (Core bundle with voice); typically 50-seat minimum. | No self-serve free tier or free trial; requires a **sales-led custom demo** and consultation. | **~$1.1B–$1.2B** annual revenue |
+| **[Aircall](https://aircall.io/)** | Cloud phone system for sales and support teams; integrates with CRMs and helpdesks, but lacks programmable media stream access for real-time voice AI. | **$30/license/mo** (Essentials, billed annually; $40/mo monthly) with a **3-license minimum** ($90/mo entry). | **7-day free trial** available directly via website. | **$204M+** ARR (**$1B** valuation) |
+| **[Vapi](https://vapi.ai/)** | Managed voice AI platform with modular orchestration and a Vapi-compatible API that OpenRing emulates. | **$0.05/min** base hosting fee + pass-through LLM/STT/TTS/telephony (**~$0.10–$0.30+/min** all-in); Core support **$29/mo**. | No time-bound trial; **$5 in free starting credits** on free $0/mo tier (4 concurrent calls, 1 phone number, 14-day retention). | **$500M** valuation (tens of millions ARR) |
+| **[Bland AI](https://www.bland.ai/)** | Managed voice AI API with all-inclusive per-minute pricing; enterprise tier adds HIPAA and self-hosted deployment options. | **$0/mo** platform fee (Start plan) at **$0.14/min** connected talk time ($0.05/min transfer); Build plan **$299/mo** at **$0.12/min**. | Freemium **Start tier** (no credit card required) with initial trial credits/inbound number, **10 concurrent calls**, and **100 calls/day** cap. | **~$250M–$500M** est. valuation ($100M+ raised) |
+| **[Retell AI](https://www.retellai.com/)** | Managed voice AI platform with component-based pricing; on-premise available only on Enterprise plans. | **$0.055/min** base voice infra (**~$0.11–$0.15+/min** all-in with TTS/LLM/telephony); phone numbers from **$2/mo**. | No time-bound trial; **$10 in free starting credits** in sandbox tier with **20 free concurrent call slots** and 10 knowledge bases. | **$100M+** ARR ($4.6M–$5.1M raised) |
 
 
 
-- **[Oracle Voice](https://www.oracle.com/)**  
+## 💻 Open-Source GitHub Projects
 
-  Enterprise voice capabilities within Oracle's CX and cloud communications stack; suited for organizations already invested in Oracle's customer experience ecosystem. Pricing is quote-based and tied to Oracle platform licensing.
+- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers)  
+  Open-source Python framework for building real-time voice and multimodal conversational agents. Supports WebRTC, WebSockets, Twilio, Daily, and dozens of STT/LLM/TTS providers with low-latency audio pipelines.
 
+- **[LiveKit Agents](https://github.com/livekit/agents)** [![GitHub stars](https://img.shields.io/github/stars/livekit/agents?style=social&color=white)](https://github.com/livekit/agents/stargazers)  
+  Framework for building real-time, server-side programmable voice and video AI agents on top of LiveKit's WebRTC infrastructure, with native SIP trunking and telephony integration.
 
+- **[TEN Framework](https://github.com/TEN-framework/ten-framework)** [![GitHub stars](https://img.shields.io/github/stars/TEN-framework/ten-framework?style=social&color=white)](https://github.com/TEN-framework/ten-framework/stargazers)  
+  Open-source framework for conversational voice AI agents featuring real-time RTC, modular C++/Go/Python extensions, and low-latency speech-to-speech orchestration.
 
-- **[Twilio](https://www.twilio.com/)**  
+- **[Dograh](https://github.com/dograh-hq/dograh)** [![GitHub stars](https://img.shields.io/github/stars/dograh-hq/dograh?style=social&color=white)](https://github.com/dograh-hq/dograh/stargazers)  
+  BSD-2-Clause open-source Vapi/Retell alternative with a **visual drag-and-drop workflow builder**. One-command Docker setup, built-in auto-generated keys and LLM/TTS/STT stack for immediate testing, and bring-your-own-provider support for Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, and Asterisk ARI. Maintained by YC alumni; optional telemetry can be disabled.
 
-  The foundational programmable communications platform, providing SIP trunking, phone numbers, TwiML, Media Streams, and the ConversationRelay API for real-time voice AI. Most open-source voice AI projects integrate Twilio as a telephony provider .
+- **[Vocode](https://github.com/vocodedev/vocode-core)** [![GitHub stars](https://img.shields.io/github/stars/vocodedev/vocode-core?style=social&color=white)](https://github.com/vocodedev/vocode-core/stargazers)  
+  Open-source Python library for building voice-based LLM agents that connect to phone calls (Twilio, Vonage), Zoom meetings, and local audio streams.
 
+- **[AVA AI Voice Agent for Asterisk](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk)** [![GitHub stars](https://img.shields.io/github/stars/hkjarral/ava-ai-voice-agent-for-asterisk?style=social&color=white)](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk/stargazers)  
+  Production-oriented AI voice agent that connects Asterisk (ARI + AudioSocket) to OpenAI Realtime, Deepgram Voice Agent, Google Live, or ElevenLabs. Configuration via YAML; documented production deployment guide covering scaling, security hardening, and Docker networking. Ships with `gpt-realtime` as the default model.
 
+- **[ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter)** [![GitHub stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social&color=white)](https://github.com/rasonyang/ai-native-callcenter/stargazers)  
+  Self-hosted AI call center built on **FreeSWITCH** where the AI answers by default and transfers to human agents via `mod_callcenter` queues. Single Go binary plus PostgreSQL and FreeSWITCH; supports OpenAI, Grok, Qwen, Doubao, or a custom Realtime gateway. One CDR per conversation across bot and human phases.
 
-- **[Vonage](https://www.vonage.com/)**  
+- **[Bolna](https://github.com/bolna-ai/bolna)** [![GitHub stars](https://img.shields.io/github/stars/bolna-ai/bolna?style=social&color=white)](https://github.com/bolna-ai/bolna/stargazers)  
+  Open-source conversational voice AI agent platform designed for end-to-end telephony workflows, supporting Twilio, Plivo, and custom SIP/WebSocket integrations.
 
-  Communications platform with programmable voice, SIP, and the Vonage AI Studio for building conversational agents. Also supported as a telephony provider by OpenRing and Dograh .
+- **[VoicEra](https://github.com/COSS-India/VoicEra)** [![GitHub stars](https://img.shields.io/github/stars/COSS-India/VoicEra?style=social&color=white)](https://github.com/COSS-India/VoicEra/stargazers)  
+  Apache-2.0 licensed, self-hosted voice AI infrastructure explicitly designed for **digital public infrastructure and low-resource languages**. Provider-neutral architecture with Bhashini and AI4Bharat integrations for Indic languages; supports Vobiz and Plivo telephony, Docker deployment, and full data ownership.
 
-
-
-- **[Five9](https://www.five9.com/)**  
-
-  Cloud contact center platform with AI-powered agent assist, IVR, and voice analytics; strong in enterprise contact center deployments rather than DIY voice AI pipelines.
-
-
-
-- **[Genesys Cloud](https://www.genesys.com/)**  
-
-  Enterprise contact center and communications platform with AI orchestration, predictive routing, and workforce engagement; a full CCaaS suite rather than a programmable voice API.
-
-
-
-- **[RingCentral](https://www.ringcentral.com/)**  
-
-  Unified communications platform with voice, video, and messaging; API access for integrations but not a primary choice for custom voice AI agent pipelines.
-
-
-
-- **[Aircall](https://aircall.io/)**  
-
-  Cloud phone system for sales and support teams; integrates with CRMs and helpdesks but does not provide the programmable media stream access needed for real-time voice AI agents.
-
-
-
-- **[Bland AI](https://www.bland.ai/)**  
-
-  Managed voice AI API with all-inclusive per-minute pricing; enterprise tier adds HIPAA and self-hosted deployment options. Concurrency limits scale from 10 (Start) to 100 (Scale) .
-
-
-
-- **[Vapi](https://vapi.ai/)**  
-
-  Managed voice AI platform charging ~$0.05/minute with a Vapi-compatible API that OpenRing emulates. Limited to 4 concurrent calls on base plans, with additional lines at $10/month per line .
-
-
-
-- **[Retell AI](https://www.retellai.com/)**  
-
-  Managed voice AI platform at ~$0.055/minute; 20 concurrent calls included, with additional capacity at $8/call/month. On-premise available only on Enterprise plans .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OpenRing](https://github.com/elifalanrocha/openring)**  
-
-  Self-hosted, MIT-licensed voice AI agent platform with a **Vapi-compatible API**—change the base URL and migrate existing Vapi configurations. No platform fees; you pay providers (Deepgram, OpenAI, Twilio, etc.) directly. Runs via `npx openring` or Docker, with a 100% local stack option (Whisper, Ollama, Kokoro). Supports Twilio, Telnyx, Plivo, Vonage, and any SIP trunk .
-
-
-
-- **[Dograh](https://github.com/dograh-hq/dograh)**  
-
-  BSD-2-Clause open-source Vapi/Retell alternative with a **visual drag-and-drop workflow builder**. One-command Docker setup, built-in auto-generated keys and LLM/TTS/STT stack for immediate testing, and bring-your-own-provider support for Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, and Asterisk ARI. Maintained by YC alumni; optional telemetry can be disabled .
-
-
-
-- **[VoicEra](https://github.com/COSS-India/VoicEra)**  
-
-  Apache-2.0 licensed, self-hosted voice AI infrastructure explicitly designed for **digital public infrastructure and low-resource languages**. Provider-neutral architecture with Bhashini and AI4Bharat integrations for Indic languages; supports Vobiz and Plivo telephony, Docker deployment, and full data ownership .
-
-
-
-- **[AVA AI Voice Agent for Asterisk](https://github.com/hkjarral/ava-ai-voice-agent-for-asterisk)**  
-
-  Production-oriented AI voice agent that connects Asterisk (ARI + AudioSocket) to OpenAI Realtime, Deepgram Voice Agent, Google Live, or ElevenLabs. Configuration via YAML; documented production deployment guide covering scaling, security hardening, and Docker networking. Ships with `gpt-realtime` as the default model .
-
-
-
-- **[ai-native-callcenter](https://github.com/rasonyang/ai-native-callcenter)**  
-
-  Self-hosted AI call center built on **FreeSWITCH** where the AI answers by default and transfers to human agents via `mod_callcenter` queues. Single Go binary plus PostgreSQL and FreeSWITCH; supports OpenAI, Grok, Qwen, Doubao, or a custom Realtime gateway. One CDR per conversation across bot and human phases .
+- **[OpenRing](https://github.com/elifalanrocha/openring)** [![GitHub stars](https://img.shields.io/github/stars/elifalanrocha/openring?style=social&color=white)](https://github.com/elifalanrocha/openring/stargazers)  
+  Self-hosted, MIT-licensed voice AI agent platform with a **Vapi-compatible API**—change the base URL and migrate existing Vapi configurations. No platform fees; you pay providers (Deepgram, OpenAI, Twilio, etc.) directly. Runs via `npx openring` or Docker, with a 100% local stack option (Whisper, Ollama, Kokoro). Supports Twilio, Telnyx, Plivo, Vonage, and any SIP trunk.
 
 
 
@@ -204,6 +170,18 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Voice-AI-Telephony-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Voice-AI-Telephony-Integration&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for checking out **Awesome-Voice-AI-Telephony-Integration**! 🙏  
+If you found this list helpful, please consider **starring ⭐**, **forking 🍴**, or **sharing 📢** this repository with others.
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Sponsor-%E2%98%95%20Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=github-sponsors&logoColor=black)](https://github.com/sponsors/ishandutta2007)
+
+---
+
 **Made for developers, contact center engineers, and organizations evaluating voice AI deployment options with an emphasis on self-hosting and vendor neutrality.**  
 
-Let's make voice AI and telephony integration more open, cost-predictable, and user-controlled.
+Let's make voice AI and telephony integration more open, cost-predictable, and user-controlled. 🚀
